@@ -1,3 +1,5 @@
+> 🔒 **Source code is private.** PressGT is a live production service with real writers and real earnings, so this repo documents what it does and how it's built. See it running at [pressgt.com](https://pressgt.com). Happy to walk through the code on a call.
+
 # PressGT — News & Article Publishing Platform
 
 A live news publishing platform where writers publish articles and **earn revenue based on per-country CPM rates**. Built full-stack and deployed on a self-configured Linux VPS.
